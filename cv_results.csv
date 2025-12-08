@@ -1,0 +1,8 @@
+Model,RMSE
+Linear OLS,"{'cv_rmse_mean': np.float64(0.1364070825902893), 'cv_rmse_std': np.float64(0.006950598298597202)}"
+Linear LMS,"{'cv_rmse_mean': np.float64(0.13717820269904038), 'cv_rmse_std': np.float64(0.01023262248191195)}"
+Polynomial OLS,"{'cv_rmse_mean': np.float64(0.15874722857439424), 'cv_rmse_std': np.float64(0.040403390147176324)}"
+Polynomial Ridge,"{'cv_rmse_mean': np.float64(0.16024384021678123), 'cv_rmse_std': np.float64(0.03678617895901738)}"
+Neural Network Regression,"{'cv_rmse_mean': np.float64(0.148236332037713), 'cv_rmse_std': np.float64(0.008367124498817474)}"
+XGBoost Regression,"{'cv_rmse_mean': np.float64(0.13067941029903687), 'cv_rmse_std': np.float64(0.008137374518867308)}"
+SVR Regression,"{'cv_rmse_mean': np.float64(0.1605262526098742), 'cv_rmse_std': np.float64(0.01292591010073193)}"
