@@ -29,11 +29,11 @@ Run the following notebooks in this order:
 - Neural Network Regression with True vs Predicted graphs
    
 5. run model4_support_vector_regression.ipynb
-- Utilized [Paper 1]([(https://arxiv.org/abs/2402.04082)])
+- Utilized Paper 1: https://arxiv.org/abs/2402.04082
 - Support Vector Regression with True vs Predicted graph
    
 6. run model5_xgboost_regression.ipynb
-- Utilized [Paper 2]([(https://arxiv.org/abs/2008.09922)])
+- Utilized Paper 2: https://arxiv.org/abs/2008.09922
 - XGBoost Regression with True vs Predicted graph
    
 7. run model_comparison.ipynb: Runs full evaluation of all models
